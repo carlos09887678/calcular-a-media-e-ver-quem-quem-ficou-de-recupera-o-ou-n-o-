@@ -1,0 +1,11 @@
+lista = "carlos","joao","rafael","lucas","arthur"
+notas =(6,5,9,8,3)
+media = sum(notas) /len(lista)
+for i , n in zip(lista, notas):
+    print(i,n)
+    if n > media:
+        print(f"{i} ficou acima da media\n")
+
+    else:
+        print(f"{i} ficou abaixo da media\n")
+        print(f"a media da turma total e {media}")
